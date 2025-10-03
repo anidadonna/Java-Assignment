@@ -1,0 +1,13 @@
+// let challenge = "30 days of JavaScript";
+// console.log(challenge);
+// console.log(challenge.length);
+// console.log(challenge.toUpperCase());
+// console.log(challenge.toLowerCase());
+// console.log(challenge.substr(3,18));
+// console.log(challenge.substring(3,21));
+// console.log(challenge.substring(0,3));
+// console.log(challenge.substr(0,3));
+// console.log(challenge.includes("Script"));
+// console.log(challenge.split(" "));
+let tech = "Facebook, Google, Microsoft, Apple, IBM, Oracle, Amazon";
+console.log(tech.split(","));
